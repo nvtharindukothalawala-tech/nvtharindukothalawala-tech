@@ -56,13 +56,13 @@
 
 <p align="center">
   <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=nvtharindukothalawala-tech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github"
+    src="https://github-readme-stats-eight-theta.vercel.app/api?username=nvtharindukothalawala-tech&show_icons=true&theme=tokyonight&hide_border=true"
     alt="GitHub statistics"
   />
+</p>
 
+<p align="center">
   <img
-    width="49%"
     src="https://streak-stats.demolab.com?user=nvtharindukothalawala-tech&theme=tokyonight&hide_border=true"
     alt="GitHub streak"
   />
@@ -74,13 +74,10 @@
 
 <p align="center">
   <img
-    width="48%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nvtharindukothalawala-tech&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"
+    src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nvtharindukothalawala-tech&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
     alt="Most used languages"
   />
 </p>
-
----
 
 ## 📈 Contribution Activity Graph
 
@@ -114,5 +111,4 @@
     />
   </picture>
 </p>
-
 
