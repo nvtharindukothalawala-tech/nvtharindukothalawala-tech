@@ -1,77 +1,207 @@
 <h1 align="center">Hi 👋, I'm Tharindu Kothalawala</h1>
-<h3 align="center">BSc (Hons) IT Undergraduate | Aspiring Software Engineer | Sri Lanka 🇱🇰</h3>
+
+<h3 align="center">
+  Data Science & AI Undergraduate | Software Engineer | Machine Learning Enthusiast
+</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nvtharindukothalawala-tech&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="https://tharindukothalawala.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-D4AF37?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/tharindu-kothalawala-09b5b4184">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="mailto:YOUR_EMAIL_ADDRESS">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
-I enjoy building things at the intersection of **software engineering, AI, and data** — from mobile apps to intelligent prediction systems. Currently deepening my knowledge in cloud architecture and big data.
-
-- 🔭 Currently working on **FUTURIX-AI** — an intelligent AI-based prediction & analysis system
-- 🌱 Currently learning **Cloud Architecture, Serverless Computing & Big Data at scale**
-- 💬 Ask me about **Android development, data analysis, or Flutter**
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/tharindu-kothalawala-09b5b4184)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nvtharindukothalawala-tech&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
+</p>
 
 ---
 
-## 🚀 Projects
+## 👨‍💻 About Me
 
-### 📱 [StudentManagementApp](https://github.com/nvtharindukothalawala-tech/StudentManagementApp)
-Android SQLite-based Student Management App for handling student records on-device.
-`Android` `SQLite` `Java`
+I am a **BSc (Hons) Information Technology undergraduate** at Sri Lanka Technological Campus with a strong interest in **Data Science, Artificial Intelligence, Machine Learning, Big Data, and Software Engineering**.
 
-### 📊 [eBay Sales Business Intelligence](https://github.com/nvtharindukothalawala-tech/ebay-sales-business-intelligence)
-eBay sales data analysis project covering time series analysis, exploratory data analysis (EDA), and an interactive Power BI dashboard.
-`Python` `Jupyter Notebook` `Power BI`
+I enjoy transforming raw data into useful insights and building intelligent systems that solve real-world problems. My projects include AI-powered trading systems, healthcare machine learning applications, big data analytics pipelines, business intelligence dashboards, mobile applications, and desktop software.
 
-### 🤖 FUTURIX-AI
-Intelligent AI-based prediction and analysis system, built around machine learning pipelines for accurate, data-driven insights.
-`Python` `Machine Learning`
-
-### 📲 Flutter Apps
-A collection of mobile app practice projects exploring Flutter's UI toolkit, state management, and cross-platform development.
-`Flutter` `Dart`
+- 🔭 Currently developing **Aladdin – AI Forex Trading Assistant**
+- 🏥 Contributing to **SmartCare Hospital AI**
+- 📊 Interested in **Data Science, Machine Learning, AI Agents, and Business Intelligence**
+- 🌱 Learning **Cloud Architecture, Big Data, DevOps, and scalable AI systems**
+- 💬 Ask me about **Python, Machine Learning, Power BI, PySpark, Flutter, or FastAPI**
+- 🌍 Based in **Sri Lanka**
+- 🌐 Portfolio: [tharindukothalawala.vercel.app](https://tharindukothalawala.vercel.app)
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧞 Aladdin – AI Forex Trading Assistant</h3>
+      <p>
+        An AI-powered multi-agent Forex trading assistant supporting market analysis,
+        economic news analysis, risk management, trade planning, journaling,
+        performance analytics, and explainable AI coaching.
+      </p>
+      <p>
+        <strong>Technologies:</strong><br>
+        Python, FastAPI, PostgreSQL, SQLAlchemy, AI Agents, Docker, GitHub Actions
+      </p>
+      <a href="https://github.com/nvtharindukothalawala-tech/Aladdin-forex-ai">
+        View Repository
+      </a>
+    </td>
+
+    <td width="50%" valign="top">
+      <h3>🏥 SmartCare Hospital AI</h3>
+      <p>
+        A collaborative AI healthcare project that predicts patient disease risk
+        using machine learning, model evaluation, explainable AI with SHAP,
+        and an interactive Streamlit application.
+      </p>
+      <p>
+        <strong>Technologies:</strong><br>
+        Python, Pandas, Scikit-learn, XGBoost, SHAP, Streamlit
+      </p>
+      <a href="https://github.com/nvtharindukothalawala-tech/smartcare-ai-project">
+        View Repository
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Scalable Retail Analytics Pipeline</h3>
+      <p>
+        A big data analytics pipeline that processes more than 541,000 retail
+        transactions using Bronze, Silver, and Gold data layers, RFM analysis,
+        market-basket analysis, and MongoDB storage.
+      </p>
+      <p>
+        <strong>Technologies:</strong><br>
+        Python, PySpark, MongoDB, Jupyter Notebook, Big Data
+      </p>
+      <a href="https://github.com/nvtharindukothalawala-tech/Scalable-Retail-Analytics-Pipeline">
+        View Repository
+      </a>
+    </td>
+
+    <td width="50%" valign="top">
+      <h3>📈 eBay Sales Business Intelligence</h3>
+      <p>
+        A business intelligence project based on real eBay sales data,
+        covering data cleaning, exploratory analysis, time-series analysis,
+        machine learning, and interactive Power BI dashboards.
+      </p>
+      <p>
+        <strong>Technologies:</strong><br>
+        Python, Pandas, Scikit-learn, Jupyter Notebook, Power BI
+      </p>
+      <a href="https://github.com/nvtharindukothalawala-tech/ebay-sales-business-intelligence">
+        View Repository
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 Lanka Smart Mart</h3>
+      <p>
+        A full-stack e-commerce mobile application with Firebase authentication,
+        offline SQLite storage, inventory management, real-time synchronization,
+        and AI-powered product recognition.
+      </p>
+      <p>
+        <strong>Technologies:</strong><br>
+        Flutter, Dart, Firebase, SQLite, Google ML Kit
+      </p>
+      <a href="https://github.com/nvtharindukothalawala-tech/Lanka-Smart-Mart">
+        View Repository
+      </a>
+    </td>
+
+    <td width="50%" valign="top">
+      <h3>📝 QuizServer</h3>
+      <p>
+        An Electron desktop application that allows teachers to host quizzes
+        over a local network while students join through a browser using
+        a LAN URL or QR code.
+      </p>
+      <p>
+        <strong>Technologies:</strong><br>
+        Electron, JavaScript, Node.js, HTML, CSS
+      </p>
+      <a href="https://github.com/nvtharindukothalawala-tech/QuizServer">
+        View Repository
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 Student Management App</h3>
+      <p>
+        An Android application for managing student records with SQLite,
+        form validation, student counting, and complete CRUD operations.
+      </p>
+      <p>
+        <strong>Technologies:</strong><br>
+        Java, Android Studio, SQLite
+      </p>
+      <a href="https://github.com/nvtharindukothalawala-tech/StudentManagementApp">
+        View Repository
+      </a>
+    </td>
+
+    <td width="50%" valign="top">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>
+        A responsive portfolio website showcasing my projects, skills,
+        education, certifications, and software development experience.
+      </p>
+      <p>
+        <strong>Technologies:</strong><br>
+        Next.js, React, TypeScript, Tailwind CSS, Framer Motion
+      </p>
+      <a href="https://tharindukothalawala.vercel.app">
+        View Live Portfolio
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧠 Data Science & AI Skills
 
 <p align="left">
-<a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-<a href="https://dart.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="dart" width="40" height="40"/></a>
-<a href="https://flutter.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="flutter" width="40" height="40"/></a>
-<a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-<a href="https://www.sqlite.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="sqlite" width="40" height="40"/></a>
-<a href="https://jupyter.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/></a>
-<a href="https://powerbi.microsoft.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powerbi/powerbi-original.svg" alt="powerbi" width="40" height="40"/></a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-EB5B28?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
----
+### Areas of Interest
 
-## 📈 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=nvtharindukothalawala-tech&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nvtharindukothalawala-tech&theme=default&hide_border=true" alt="GitHub streak" width="48%"/>
-</p>
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nvtharindukothalawala-tech&layout=compact&theme=default&hide_border=true" alt="top languages" />
-</p>
-
----
-
-## 📖 Currently Learning
-- Cloud Architecture & Serverless Computing
-- Big Data Processing at scale
-- DevOps fundamentals & CI/CD pipelines
-
----
-
-## 📬 Connect with me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/tharindu-kothalawala-09b5b4184" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" width="32" height="32"/></a>
-</p>
-
-<p align="center"><i>Portfolio link coming soon.</i></p>
+```text
+Machine Learning             Exploratory Data Analysis
+Data Cleaning                Data Preprocessing
+Feature Engineering          Statistical Analysis
+Model Evaluation             Time-Series Analysis
+Business Intelligence        Data Visualization
+Big Data Analytics           Explainable AI
+AI Agents                    Predictive Analytics
