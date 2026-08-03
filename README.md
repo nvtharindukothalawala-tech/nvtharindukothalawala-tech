@@ -52,6 +52,67 @@
   <img src="https://skillicons.dev/icons?i=python" alt="Python" />
 </p>
 
+## 📊 GitHub Statistics
 
+<p align="center">
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=nvtharindukothalawala-tech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github"
+    alt="GitHub statistics"
+  />
+
+  <img
+    width="49%"
+    src="https://streak-stats.demolab.com?user=nvtharindukothalawala-tech&theme=tokyonight&hide_border=true"
+    alt="GitHub streak"
+  />
+</p>
+
+---
+
+## 📚 Most Used Languages
+
+<p align="center">
+  <img
+    width="48%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nvtharindukothalawala-tech&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"
+    alt="Most used languages"
+  />
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=nvtharindukothalawala-tech&theme=tokyo-night&hide_border=true&area=true&custom_title=Tharindu's%20Contribution%20Activity"
+    width="100%"
+    alt="GitHub contribution activity graph"
+  />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/nvtharindukothalawala-tech/nvtharindukothalawala-tech/output/github-contribution-grid-snake-dark.svg"
+    />
+
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/nvtharindukothalawala-tech/nvtharindukothalawala-tech/output/github-contribution-grid-snake.svg"
+    />
+
+    <img
+      src="https://raw.githubusercontent.com/nvtharindukothalawala-tech/nvtharindukothalawala-tech/output/github-contribution-grid-snake.svg"
+      alt="Animated GitHub contribution snake"
+    />
+  </picture>
+</p>
 
 
