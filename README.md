@@ -100,14 +100,6 @@
 
 ---
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/nvtharindukothalawala-tech/nvtharindukothalawala-tech/output/github-contribution-grid-snake-dark.svg"
-    alt="Animated GitHub contribution snake"
-  />
-</p>
 
 <!--
   Note: the contribution snake above only renders once you've set up the
