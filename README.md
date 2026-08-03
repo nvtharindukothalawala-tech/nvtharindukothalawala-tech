@@ -47,9 +47,18 @@
   />
 </p>
 
+## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=python,r,mysql,postgres,fastapi,tensorflow,sklearn,pandas,jupyter,git,github,vscode,linux" alt="Tech stack icons" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
 </p>
 
 ## 📊 GitHub Statistics
@@ -99,3 +108,10 @@
     alt="Animated GitHub contribution snake"
   />
 </p>
+
+<!--
+  Note: the contribution snake above only renders once you've set up the
+  Platane/snk GitHub Action in this repo to generate and push the SVG
+  to an "output" branch. If you haven't added that workflow yet, this
+  image will show as broken.
+-->
