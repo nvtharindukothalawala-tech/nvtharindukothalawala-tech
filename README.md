@@ -47,9 +47,7 @@
   />
 </p>
 
----
 
-## 🧠 Data Science & Artificial Intelligence
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python" alt="Python" />
@@ -68,13 +66,4 @@
   <img src="https://img.shields.io/badge/SHAP-Explainable%20AI-8B5CF6?style=for-the-badge" alt="SHAP" />
 </p>
 
-### Main Areas
 
-```text
-Machine Learning              Exploratory Data Analysis
-Data Cleaning                 Data Preprocessing
-Feature Engineering           Statistical Analysis
-Model Evaluation              Time-Series Analysis
-Predictive Analytics          Data Visualization
-Business Intelligence         Big Data Analytics
-Explainable AI                AI Agent Development
