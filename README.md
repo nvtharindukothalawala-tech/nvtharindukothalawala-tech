@@ -47,7 +47,7 @@
   />
 </p>
 
-## 🛠️ Tech Stack
+
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,r,mysql,postgres,fastapi,tensorflow,sklearn,pandas,jupyter,git,github,vscode,linux" alt="Tech stack icons" />
@@ -61,7 +61,7 @@
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
 </p>
 
-## 📊 GitHub Statistics
+
 
 <p align="center">
   <img
@@ -79,7 +79,7 @@
 
 ---
 
-## 📚 Most Used Languages
+
 
 <p align="center">
   <img
@@ -88,7 +88,7 @@
   />
 </p>
 
-## 📈 Contribution Activity Graph
+
 
 <p align="center">
   <img
