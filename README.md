@@ -10,21 +10,6 @@
 
 <!-- Animated typing text -->
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=950&lines=Hi%2C+I'm+Tharindu+Kothalawala+%F0%9F%91%8B;Data+Science+%26+AI+Undergraduate;Machine+Learning+and+Big+Data+Enthusiast;Python+%7C+Power+BI+%7C+PySpark+%7C+FastAPI;Building+Intelligent+Data-Driven+Systems"
-    alt="Animated introduction"
-  />
-</p>
-
-<p align="center">
-  <a href="https://tharindukothalawala.vercel.app">
-    <img
-      src="https://img.shields.io/badge/Portfolio-Visit%20Website-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"
-      alt="Portfolio"
-    />
-  </a>
-
   <a href="https://www.linkedin.com/in/tharindu-kothalawala-09b5b4184">
     <img
       src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
